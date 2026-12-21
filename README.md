@@ -1,5 +1,7 @@
 # X-Trainer six simulation scenes
 
+[中文](README.zh.md) | [English](README.md)
+
 The six X-Trainer simulation scenes are stored directly in this repository as eight numbered parts. The same archive is also available in the [v1.0.0 release](https://github.com/Dobot-Edu/xtrainer-six-scenes/releases/tag/v1.0.0).
 
 Clone the repository and reassemble the 335 MiB archive:
