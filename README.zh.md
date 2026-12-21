@@ -2,6 +2,12 @@
 
 [中文](README.zh.md) | [English](README.md)
 
+![Scenes 6](https://img.shields.io/badge/Scenes-6-1666B0)
+![Format USD](https://img.shields.io/badge/Format-USD-8552BA)
+![Archive 8 parts](https://img.shields.io/badge/Archive-8%20parts-137B70?logo=files&logoColor=white)
+![Size 335 MiB](https://img.shields.io/badge/Size-335%20MiB-415DA5)
+![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-468721?logo=github&logoColor=white)
+
 本仓库将 X-Trainer 的六个仿真场景打包为 8 个按编号排列的分卷。也可以在 [v1.0.0 发布页](https://github.com/Dobot-Edu/xtrainer-six-scenes/releases/tag/v1.0.0) 下载同一份压缩包。
 
 克隆仓库后，运行以下命令合并分卷并校验 335 MiB 的压缩包。
